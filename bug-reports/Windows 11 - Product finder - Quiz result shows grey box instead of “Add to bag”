@@ -1,0 +1,18 @@
+Actions performed:
+    1. Open https://www.clarins.co.uk/
+    2. Click on “Services” in the navigation bar
+    3. Scroll down to the Finders section, “Browse our online Beauty Tools”
+    4. Click on “Moisturiser finder”
+    5. After being redirected to the Moisturiser finder page, click "Find my perfect moisturiser in 30 seconds!"
+    6. In the quiz choose: “Hydration” - “Energize” - “In the day” - “Dry”
+
+Expected result:
+    The recommended product loads with its price, purchase options, quantity selector, and a working “Add to bag” button so you can add it to the bag straight from the quiz.
+
+Actual result:
+    The recommended product, price, and "One time purchase"/"Subscription" options load, but the quantity selector and “Add to bag” button are replaced by an empty grey box, so the product cannot be added to the bag from the quiz.
+
+Attachments:
+    https://platform.applause.com/services/links/v1/external/f03a68bb78052dae9b76524b23df73ca411582131787c99b69e41c6c47b286ab
+    https://platform.applause.com/services/links/v1/external/5e8642616a19ac532e6143180d7a17a82835e435f527255deddf7372d5a5ba95
+    https://platform.applause.com/services/links/v1/external/12b6f3cc1bc4e74379b32a8844bdf6f43afc2aa0f4fc338f57a7a52f97125bb9

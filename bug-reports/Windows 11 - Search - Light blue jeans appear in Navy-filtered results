@@ -1,0 +1,21 @@
+Actions performed:
+    1. Open https://www.marksandspencer.com/
+    2. Click "Search product, code or brand" bar at the top of the page
+    3. Enter "Jeans" and press Enter
+    4. Click the "Colour" dropdown
+    5. Select "Navy"
+    6. Scroll down to the bottom of the page and click the right arrow to navigate to the second page
+    7. Once the second page loads, scroll down to the bottom again and click the right arrow to navigate to the third page
+    8. Click "Levi's Ribcage Flared Jeans"
+
+Expected result:
+    Only jeans available in Navy or dark navy shades appear in the search results with the "Navy" colour filter active, while light blue-only items are excluded
+
+Actual result:
+    Light blue jeans, such as "Levi's Ribcage Flared Jeans" appear in the search results on Page 3 despite the "Navy" colour filter being active, and their product pages confirm they are only available in "BELINDAS LIGHT" with no "Navy" or darker colour option.
+
+Attachments:
+    https://platform.applause.com/services/links/v1/external/b49144cfb6ff6b2c32e5ce578d804c23f024e03d74496a2835738bcf0b8edc62
+    https://platform.applause.com/services/links/v1/external/6ede8f829915e9feeac9c6c4c0cfaf21674587aac8c4ea86a456bde98cc4c864
+    https://platform.applause.com/services/links/v1/external/a4d363c7a17f95d3bbce060300671978b88b5769fb53d80e99325f384c507757
+    https://platform.applause.com/services/links/v1/external/81075f67c690ea3c81326fab412d37a648a024f6c4bc116e333a87f626fcd9fd
