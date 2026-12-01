@@ -2,20 +2,25 @@
 
 **Application:** ThriftBooks  
 **URL:** https://www.thriftbooks.com/  
-**Environment:** Windows 11, Firefox 149.0.2, logged-out user (original session)  
+**Environment:** Debian, Chrome 158.0.8127.88, logged-out user (original session)  
 **Severity:** Medium (proposed)  
 **Reproducibility:** 3/3 originally; reproduced again by the tester
 
 ## Preconditions
 
-Open the [empty-query browse page](https://www.thriftbooks.com/browse/?b.search=#b.s=mostPopular-desc&b.p=1&b.pp=50&b.oos&b.tile). Most popular sorting and Show out of stock items are enabled.
+<!-- Open the [empty-query browse page](https://www.thriftbooks.com/browse/?b.search=#b.s=mostPopular-desc&b.p=1&b.pp=50&b.oos&b.tile). Most popular sorting and Show out of stock items are enabled.
+-->
+## Steps to reproduce (uTest format)
 
-## Steps to reproduce
 
-1. Select tile view instead of grid view so item tags are visible.
-2. Scroll to the **Exclude** filter.
-3. Enter `Good` in the Exclude field.
-4. Press Enter.
+
+Open the (homepage link) 
+Click on search icon for an empty query search
+Click on cross for the selected by default filter on the left "Show Out Of Stock Items"
+Scroll to the "Exclude" filter.
+Enter "Good" in the "Exclude" field.
+Press Enter
+Scroll up and select tile view instead of grid view so item tags are visible.
 
 ## Expected result
 
