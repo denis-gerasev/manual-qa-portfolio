@@ -9,7 +9,7 @@ A collection of practical manual testing work for web and Android applications, 
 | [Bug reports](./bug-reports/) | Five functional and visual findings with supporting evidence |
 | [Test cases](./test-cases/) | Login, logout and registration test design |
 | [Checklists](./checklists/) | E-commerce exploratory testing checklist |
-| [Test reports](./test-reports/) | Login test execution report (pending) |
+| [Test reports](./test-reports/) | Completed login test execution report (5/5 passed) |
 
 ## Bug reports
 
@@ -23,8 +23,8 @@ A collection of practical manual testing work for web and Android applications, 
 
 ## Test design
 
-- [Login and logout](./test-cases/login.md) — positive and negative cases against a public practice application.
+- [Login and logout](./test-cases/login.md) — five executed positive and negative cases against a public practice application.
 - [Registration](./test-cases/registration.md) — positive, negative and boundary value cases based on assumed requirements.
 - [E-commerce checklist](./checklists/ecommerce-checklist.md) — navigation, responsive layout, search and cart.
 
-Some reports document historical observations and may no longer reflect current application behavior. The Breezy Weather finding is an independent observation of a previously reported issue, not a newly submitted defect. Test execution is pending.
+Some reports document historical observations and may no longer reflect current application behavior. The Breezy Weather finding is an independent observation of a previously reported issue, not a newly submitted defect. The login suite was executed on 2026-12-01 (5/5 passed). Registration test cases and the e-commerce checklist are unexecuted design artifacts.

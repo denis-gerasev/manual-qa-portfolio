@@ -2,9 +2,10 @@
 
 **Application:** [Practice Test Automation — Test Login](https://practicetestautomation.com/practice-test-login/)  
 **Scope:** Login validation and logout  
-**Execution:** Not run
+**Execution date:** 2026-12-01  
+**Environment:** Debian, Google Chrome 158.0.8127.88
 
-The public practice page documents the valid credentials and the expected results for successful login, invalid username and invalid password. Empty-field and logout expectations are proposed and should be confirmed during execution. These are public demo credentials, not personal account credentials.
+The public practice page documents the valid credentials and the expected results for successful login, invalid username and invalid password. The empty-field and logout cases use the expected behavior defined for this suite. These are public demo credentials, not personal account credentials.
 
 ## TC-LOGIN-001 — Verify login with valid credentials
 
@@ -26,8 +27,8 @@ The public practice page documents the valid credentials and the expected result
 - A success message is displayed.
 - A Log out button is visible.
 
-**Actual result:** —  
-**Status:** Not run
+**Actual result:** Matches expected result.  
+**Status:** Passed
 
 ---
 
@@ -50,8 +51,8 @@ The public practice page documents the valid credentials and the expected result
 - Login is unsuccessful; the user remains on the login page.
 - Error message: `Your password is invalid!`
 
-**Actual result:** —  
-**Status:** Not run
+**Actual result:** Matches expected result.  
+**Status:** Passed
 
 ---
 
@@ -73,8 +74,8 @@ The public practice page documents the valid credentials and the expected result
 - Login is unsuccessful; the user remains on the login page.
 - A validation or error message is displayed. Exact wording to be confirmed.
 
-**Actual result:** —  
-**Status:** Not run
+**Actual result:** Login was rejected. The message `Your username is invalid!` was displayed.  
+**Status:** Passed
 
 ---
 
@@ -97,8 +98,8 @@ The public practice page documents the valid credentials and the expected result
 - Login is unsuccessful; the user remains on the login page.
 - Error message: `Your username is invalid!`
 
-**Actual result:** —  
-**Status:** Not run
+**Actual result:** Matches expected result.  
+**Status:** Passed
 
 ---
 
@@ -119,5 +120,5 @@ The public practice page documents the valid credentials and the expected result
 - User is returned to the login page.
 - Login form is displayed.
 
-**Actual result:** —  
-**Status:** Not run
+**Actual result:** Matches expected result.  
+**Status:** Passed
