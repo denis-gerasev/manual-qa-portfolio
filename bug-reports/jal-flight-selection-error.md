@@ -1,9 +1,8 @@
-# BR-008 — Flight selection — System error after using Android Back gesture
-
+**Title:** Pixel 8 - Flight selection - System error after using Android Back gesture  
 **Application:** JAL  
-**Environment:** Pixel 8, Android (OS build and app version not recorded)  
+**Environment:** Pixel 8, Android build CP3A.261005.005, JAL 6.6.4  
 **Issue type:** Functional  
-**Frequency:** Not recorded  
+**Frequency:** Every time  
 **Severity:** Low
 
 ## Actions performed

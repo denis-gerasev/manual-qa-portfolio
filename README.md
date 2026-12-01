@@ -13,13 +13,13 @@ A collection of practical manual testing work for web and Android applications, 
 
 ## Bug reports
 
-| ID | Application | Finding |
-| --- | --- | --- |
-| BR-003 | Breezy Weather | [Chart stuttering](./bug-reports/BR-003-weather-chart-stutter.md) |
-| BR-004 | ThriftBooks | [Exclude filter](./bug-reports/BR-004-exclude-filter.md) |
-| BR-006 | Clarins | [Missing purchase controls](./bug-reports/BR-006-product-finder.md) |
-| BR-007 | Marks & Spencer | [Colour filter mismatch](./bug-reports/BR-007-colour-filter.md) |
-| BR-008 | JAL | [Flight selection system error](./bug-reports/BR-008-flight-selection-system-error.md) |
+| Application | Finding |
+| --- | --- |
+| Breezy Weather | [Chart stuttering](./bug-reports/breezy-weather-chart-stuttering.md) |
+| ThriftBooks | [Exclude filter](./bug-reports/thriftbooks-exclude-filter.md) |
+| Clarins | [Missing purchase controls](./bug-reports/clarins-missing-purchase-controls.md) |
+| Marks & Spencer | [Colour filter mismatch](./bug-reports/marks-and-spencer-colour-filter.md) |
+| JAL | [Flight selection system error](./bug-reports/jal-flight-selection-error.md) |
 
 ## Test design
 

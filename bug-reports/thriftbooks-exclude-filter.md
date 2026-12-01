@@ -1,9 +1,8 @@
-# BR-004 — Search — Items with the specified condition remain after applying Exclude filter
-
+**Title:** Debian - Search - Items with the specified condition remain after applying Exclude filter  
 **Application:** ThriftBooks  
 **Environment:** Debian, Google Chrome 158.0.8127.88, logged-out user  
 **Issue type:** Functional  
-**Frequency:** Every time during original testing  
+**Frequency:** Every time  
 **Severity:** Medium
 
 ## Actions performed

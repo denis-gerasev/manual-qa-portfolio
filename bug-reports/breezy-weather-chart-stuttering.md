@@ -1,9 +1,8 @@
-# BR-003 — Weather charts — Visible stuttering while scrolling
-
+**Title:** Pixel 8 - Weather charts - Charts visibly stutter while scrolling  
 **Application:** Breezy Weather  
-**Environment:** Pixel 8, Android 16 CP1A.260305.018 (QPR3), Breezy Weather v6.1.3 (original test environment)  
+**Environment:** Pixel 8, Android build CP3A.261005.005, Breezy Weather 6.2.2  
 **Issue type:** Visual  
-**Frequency:** Every time during original testing  
+**Frequency:** Every time  
 **Severity:** Low
 
 ## Actions performed

@@ -1,9 +1,8 @@
-# BR-006 — Product finder — Grey box replaces purchase controls on quiz result
-
+**Title:** Windows 11 - Product finder - Grey box replaces purchase controls on quiz result  
 **Application:** Clarins UK  
 **Environment:** Windows 11, Google Chrome  
 **Issue type:** Functional  
-**Frequency:** Not recorded  
+**Frequency:** Every time  
 **Severity:** Medium
 
 ## Actions performed

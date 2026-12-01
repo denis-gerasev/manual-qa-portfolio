@@ -1,9 +1,8 @@
-# BR-007 — Search — Light-blue jeans appear in Navy-filtered results
-
+**Title:** Windows 11 - Search - Light-blue jeans appear in Navy-filtered results  
 **Application:** Marks & Spencer UK  
 **Environment:** Windows 11, Google Chrome  
 **Issue type:** Functional  
-**Frequency:** Not recorded  
+**Frequency:** Every time  
 **Severity:** Medium
 
 ## Actions performed
