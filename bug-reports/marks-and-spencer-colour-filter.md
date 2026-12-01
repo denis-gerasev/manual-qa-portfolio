@@ -26,6 +26,12 @@ Light-blue jeans, including Levi's Ribcage Flared Jeans, appear on page 3 despit
 
 ## Attachments
 
-- [Screenshot — product colour](../attachments/Bug7324172_1795620467245!Levi_s_Ribcage_Flared_Jeans__BELINDAS_LIGHT_.png)
-- [Screenshot — second example](../attachments/Bug7324172_1795620467251!Second_Light_Blue_Example.png)
-- [Screen recording](../attachments/Bug7324172_1795620467248!Colour_Filter.mp4)
+**Screenshot — product colour**
+
+![Screenshot — product colour](../attachments/marks-and-spencer-light-blue-jeans.png)
+
+**Screenshot — second example**
+
+![Screenshot — second example](../attachments/marks-and-spencer-second-example.png)
+
+[Watch screen recording](../attachments/marks-and-spencer-colour-filter.mp4)

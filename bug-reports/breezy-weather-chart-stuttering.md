@@ -22,4 +22,4 @@ Chart animations visibly stutter during scrolling. The behavior was also observe
 
 ## Attachments
 
-- [Screen recording](../attachments/Breezy%20Weather.mp4)
+[Watch screen recording](../attachments/breezy-weather-chart-stuttering.mp4)

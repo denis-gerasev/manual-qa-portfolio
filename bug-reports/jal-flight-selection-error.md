@@ -26,5 +26,8 @@ A **Notice** page displays `Error: System error` instead of the Flight Selection
 
 ## Attachments
 
-- [Screenshot — error page](../attachments/JAL%20Error%20Page.png)
-- [Screen recording](../attachments/JAL%20Error%20Page.mp4)
+**Screenshot — error page**
+
+![Screenshot — error page](../attachments/jal-error-page.png)
+
+[Watch screen recording](../attachments/jal-error-page.mp4)

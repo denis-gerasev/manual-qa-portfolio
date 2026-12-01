@@ -24,6 +24,12 @@ The recommended product, price and One time purchase / Subscription options load
 
 ## Attachments
 
-- [Screenshot — actual result](../attachments/Bug7319099_1795095874194!Add_to_Bag_Grey_Box.png)
-- [Screen recording](../attachments/Bug7319099_1795095874203!Add_to_Bag_Grey_Box.mp4)
-- [Screenshot — working example](../attachments/Bug7319099_1795108291252!Add_to_Bag_Working_Example.png)
+**Screenshot — actual result**
+
+![Screenshot — actual result](../attachments/clarins-grey-box.png)
+
+**Screenshot — working example**
+
+![Screenshot — working example](../attachments/clarins-working-example.png)
+
+[Watch screen recording](../attachments/clarins-product-finder.mp4)

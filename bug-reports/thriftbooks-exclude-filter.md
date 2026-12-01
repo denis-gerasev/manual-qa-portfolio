@@ -25,4 +25,4 @@ Items labeled Good remain visible in the search results after applying the Exclu
 
 ## Attachments
 
-- [Screen recording](../attachments/ThriftBooks%20Exclude.mp4)
+[Watch screen recording](../attachments/thriftbooks-exclude-filter.mp4)
