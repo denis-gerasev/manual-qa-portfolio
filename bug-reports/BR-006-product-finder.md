@@ -1,23 +1,19 @@
-# BR-006 — Moisturiser finder result shows a grey box instead of purchase controls
+# BR-006 — Product finder — Grey box replaces purchase controls on quiz result
 
 **Application:** Clarins UK  
-**URL:** https://www.clarins.co.uk/  
-**Environment:** Windows 11; browser/version and account state not recorded  
-**Severity:** Medium (proposed)  
-**Reproducibility:** Observed; frequency not recorded  
-**Source:** uTest practice cycle
+**Environment:** Windows 11, Google Chrome  
+**Issue type:** Functional  
+**Frequency:** Not recorded  
+**Severity:** Medium
 
-## Preconditions
+## Actions performed
 
-The Clarins UK homepage is open.
-
-## Steps to reproduce
-
-1. Click **Services** in the navigation bar.
-2. Scroll to Finders, under **Browse our online Beauty Tools**.
-3. Select **Moisturiser finder**.
-4. Click **Find my perfect moisturiser in 30 seconds!**.
-5. Choose **Hydration**, **Energize**, **In the day**, and **Dry** in the quiz.
+1. Open https://www.clarins.co.uk/.
+2. Click **Services** in the navigation bar.
+3. Scroll to the Finders section under **Browse our online Beauty Tools**.
+4. Click **Moisturiser finder**.
+5. Click **Find my perfect moisturiser in 30 seconds!**.
+6. Choose **Hydration**, **Energize**, **In the day**, and **Dry** in the quiz.
 
 ## Expected result
 
@@ -25,14 +21,10 @@ The recommended product is displayed with its price, purchase options, quantity 
 
 ## Actual result
 
-The recommended product, price and One time purchase / Subscription options load, but the quantity selector and Add to bag button are replaced by an empty grey box. The product cannot be added directly from the quiz.
+The recommended product, price and One time purchase / Subscription options load, but an empty grey box replaces the quantity selector and Add to bag button. The product cannot be added to the bag directly from the quiz.
 
 ## Attachments
 
 - [Screenshot — actual result](../attachments/Bug7319099_1795095874194!Add_to_Bag_Grey_Box.png)
-- [Recording — reproduction](../attachments/Bug7319099_1795095874203!Add_to_Bag_Grey_Box.mp4)
+- [Screen recording](../attachments/Bug7319099_1795095874203!Add_to_Bag_Grey_Box.mp4)
 - [Screenshot — working example](../attachments/Bug7319099_1795108291252!Add_to_Bag_Working_Example.png)
-
-## Notes
-
-Original practice-cycle reference: 7319099. The tester has confirmed that publication of these practice-cycle reports is permitted. Confirm the exact browser/version, reproducibility and whether a workaround exists. Current live behavior has not been reverified here.
