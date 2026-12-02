@@ -3,18 +3,19 @@
 **Environment:** Pixel 8, Android build CP3A.261005.005, JAL 6.6.4  
 **Issue type:** Functional  
 **Frequency:** Every time  
-**Severity:** Low
+**Severity:** Medium  
+**Priority:** Medium
 
 **Actions performed:**
 
-1. Open the JAL app.
-2. Tap "Book" at the bottom of the screen.
-3. Select "Dec 31" as the departure date for a "One way" flight.
-4. Tap "Search".
-5. Tap "Allow all cookies".
-6. Scroll to the bottom of the page.
-7. Tap "JAL Home".
-8. Swipe inward from the edge of the screen to perform the Android "Back" gesture.
+1. Open the JAL app
+2. Tap "Book" at the bottom of the screen
+3. Select "Dec 31" as the departure date for a "One way" flight
+4. Tap "Search"
+5. Tap "Allow all cookies"
+6. Scroll to the bottom of the page
+7. Tap "JAL Home"
+8. Swipe inward from the edge of the screen to perform the Android "Back" gesture
 
 **Expected result:**
 

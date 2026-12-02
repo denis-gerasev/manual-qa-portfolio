@@ -1,16 +1,17 @@
 **Title:** Pixel 8 - Weather charts - Charts visibly stutter while scrolling  
 **Application:** Breezy Weather  
 **Environment:** Pixel 8, Android build CP3A.261005.005, Breezy Weather 6.2.2  
-**Issue type:** Visual  
+**Issue type:** Performance  
 **Frequency:** Every time  
-**Severity:** Low
+**Severity:** Low  
+**Priority:** Low
 
 **Actions performed:**
 
-1. Open Breezy Weather and wait for the weather data to load.
-2. Scroll down to "Widgets".
-3. Tap "Air Quality".
-4. Scroll up and down on the "Air Quality" screen.
+1. Open Breezy Weather and wait for the weather data to load
+2. Scroll down to "Widgets"
+3. Tap "Air Quality"
+4. Scroll up and down on the "Air Quality" screen
 
 **Expected result:**
 

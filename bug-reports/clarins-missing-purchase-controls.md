@@ -3,16 +3,17 @@
 **Environment:** Windows 11, Google Chrome  
 **Issue type:** Functional  
 **Frequency:** Every time  
-**Severity:** Medium
+**Severity:** Medium  
+**Priority:** High
 
 **Actions performed:**
 
-1. Open https://www.clarins.co.uk/.
-2. Click "Services" in the navigation bar.
-3. Scroll to the Finders section under "Browse our online Beauty Tools".
-4. Click "Moisturiser finder".
-5. Click "Find my perfect moisturiser in 30 seconds!".
-6. Choose "Hydration", "Energize", "In the day", and "Dry" in the quiz.
+1. Open https://www.clarins.co.uk/
+2. Click "Services" in the navigation bar
+3. Scroll to the Finders section under "Browse our online Beauty Tools"
+4. Click "Moisturiser finder"
+5. Click "Find my perfect moisturiser in 30 seconds!"
+6. Choose "Hydration", "Energize", "In the day", and "Dry" in the quiz
 
 **Expected result:**
 

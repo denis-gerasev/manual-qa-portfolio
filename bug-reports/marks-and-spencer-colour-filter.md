@@ -3,18 +3,19 @@
 **Environment:** Windows 11, Google Chrome  
 **Issue type:** Functional  
 **Frequency:** Every time  
-**Severity:** Medium
+**Severity:** Medium  
+**Priority:** Medium
 
 **Actions performed:**
 
-1. Open https://www.marksandspencer.com/.
-2. Click the "Search product, code or brand" field.
-3. Enter "Jeans" and press Enter.
-4. Click the "Colour" dropdown.
-5. Select "Navy".
-6. Scroll to the bottom of the page and click the right arrow to navigate to page 2.
-7. Repeat to navigate to page 3.
-8. Open "Levi's Ribcage Flared Jeans".
+1. Open https://www.marksandspencer.com/
+2. Click the "Search product, code or brand" field
+3. Enter "Jeans" and press Enter
+4. Click the "Colour" dropdown
+5. Select "Navy"
+6. Scroll to the bottom of the page and click the right arrow to navigate to page 2
+7. Repeat to navigate to page 3
+8. Open "Levi's Ribcage Flared Jeans"
 
 **Expected result:**
 

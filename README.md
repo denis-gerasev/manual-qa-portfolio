@@ -6,7 +6,7 @@ A collection of practical manual testing work for web and Android applications, 
 
 | Section | Description |
 | --- | --- |
-| [Bug reports](./bug-reports/) | Five functional and visual findings with supporting evidence |
+| [Bug reports](./bug-reports/) | Five functional and performance findings with supporting evidence |
 | [Test cases](./test-cases/) | Login, logout and registration test design |
 | [Checklists](./checklists/) | E-commerce exploratory testing checklist |
 | [Test reports](./test-reports/) | Completed login test execution report (5/5 passed) |
@@ -20,6 +20,8 @@ A collection of practical manual testing work for web and Android applications, 
 | Clarins | [Missing purchase controls](./bug-reports/clarins-missing-purchase-controls.md) |
 | Marks & Spencer | [Colour filter mismatch](./bug-reports/marks-and-spencer-colour-filter.md) |
 | JAL | [Flight selection system error](./bug-reports/jal-flight-selection-error.md) |
+
+Severity and priority reflect my assessment of impact and urgency, not official product-team decisions.
 
 ## Test design
 
