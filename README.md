@@ -1,19 +1,19 @@
 # Manual QA Portfolio
 
-A collection of practical manual testing work for web and Android applications, including independent testing and uTest practice cycles.
+Examples of manual testing for web and Android products.
 
-## Portfolio contents
+## Contents
 
 | Section | Description |
 | --- | --- |
-| [Bug reports](./bug-reports/) | Five functional and performance findings with supporting evidence |
-| [Test cases](./test-cases/) | Login, logout and registration test design |
-| [Checklists](./checklists/) | E-commerce exploratory testing checklist |
-| [Test reports](./test-reports/) | Completed login test execution report (5/5 passed) |
+| [Bug reports](./bug-reports/) | 5 bug reports with supporting evidence |
+| [Test cases](./test-cases/) | Login, logout and registration |
+| [Checklists](./checklists/) | E-commerce testing |
+| [Test reports](./test-reports/) | Login test execution (5/5 passed) |
 
 ## Bug reports
 
-| Product | Finding |
+| Product | Issue |
 | --- | --- |
 | Breezy Weather | [Chart stuttering](./bug-reports/breezy-weather-chart-stuttering.md) |
 | ThriftBooks | [Exclude filter](./bug-reports/thriftbooks-exclude-filter.md) |
@@ -21,12 +21,31 @@ A collection of practical manual testing work for web and Android applications, 
 | Marks & Spencer | [Colour filter mismatch](./bug-reports/marks-and-spencer-colour-filter.md) |
 | JAL | [Flight selection system error](./bug-reports/jal-flight-selection-error.md) |
 
-Severity and priority reflect my assessment of impact and urgency, not official product-team decisions.
+The True Skate Merch website used for the checklist is no longer available.
 
-## Test design
+---
 
-- [Login and logout](./test-cases/login.md) — five executed positive and negative cases against a public practice application.
-- [Registration](./test-cases/registration.md) — positive, negative and boundary value cases based on assumed requirements.
-- [E-commerce checklist](./checklists/ecommerce-checklist.md) — historical checklist for True Skate Merch (website currently unavailable), covering navigation, responsive layout, search and cart.
+# Портфолио Manual QA
 
-Some reports document historical observations and may no longer reflect current application behavior. The Breezy Weather finding is an independent observation of a previously reported issue, not a newly submitted defect. Registration test cases and the e-commerce checklist are unexecuted design artifacts.
+Примеры ручного тестирования веб-сайтов и Android-приложений.
+
+## Содержание
+
+| Раздел | Описание |
+| --- | --- |
+| [Баг-репорты](./bug-reports/) | 5 баг-репортов с приложенными материалами |
+| [Тест-кейсы](./test-cases/) | Авторизация, выход из аккаунта и регистрация |
+| [Чек-листы](./checklists/) | Тестирование интернет-магазина |
+| [Отчёты о тестировании](./test-reports/) | Результаты тестирования авторизации (5/5) |
+
+## Баг-репорты
+
+| Продукт | Проблема |
+| --- | --- |
+| Breezy Weather | [Прерывистая анимация графиков](./bug-reports/breezy-weather-chart-stuttering.md) |
+| ThriftBooks | [Некорректная работа фильтра исключения](./bug-reports/thriftbooks-exclude-filter.md) |
+| Clarins | [Отсутствие элементов управления покупкой](./bug-reports/clarins-missing-purchase-controls.md) |
+| Marks & Spencer | [Некорректная фильтрация по цвету](./bug-reports/marks-and-spencer-colour-filter.md) |
+| JAL | [Системная ошибка при выборе рейса](./bug-reports/jal-flight-selection-error.md) |
+
+Сайт True Skate Merch, для которого был составлен чек-лист, больше недоступен.
