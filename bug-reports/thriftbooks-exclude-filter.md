@@ -1,6 +1,6 @@
-**Title:** Debian - Search - Items with the specified condition remain after applying Exclude filter  
+**Title:** Debian - Search - Exclude filter fails to exclude items with the selected condition  
 **Application:** ThriftBooks  
-**Environment:** Debian, Google Chrome 158.0.8127.88, logged-out user  
+**Environment:** Debian, Google Chrome 158.0.8127.88  
 **Issue type:** Functional  
 **Frequency:** Every time  
 **Severity:** Medium  

@@ -1,6 +1,6 @@
 **Title:** Windows 11 - Search - Light-blue jeans appear in Navy-filtered results  
 **Application:** Marks & Spencer UK  
-**Environment:** Windows 11, Google Chrome  
+**Environment:** Windows 11, Google Chrome 158.0.8127.88  
 **Issue type:** Functional  
 **Frequency:** Every time  
 **Severity:** Medium  
