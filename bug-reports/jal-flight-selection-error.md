@@ -5,28 +5,28 @@
 **Frequency:** Every time  
 **Severity:** Low
 
-## Actions performed
+**Actions performed:**
 
 1. Open the JAL app.
-2. Tap **Book** at the bottom of the screen.
-3. Select **Dec 31** as the departure date for a **One way** flight.
-4. Tap **Search**.
-5. Tap **Allow all cookies**.
+2. Tap "Book" at the bottom of the screen.
+3. Select "Dec 31" as the departure date for a "One way" flight.
+4. Tap "Search".
+5. Tap "Allow all cookies".
 6. Scroll to the bottom of the page.
-7. Tap **JAL Home**.
-8. Swipe inward from the edge of the screen to perform the Android Back gesture.
+7. Tap "JAL Home".
+8. Swipe inward from the edge of the screen to perform the Android "Back" gesture.
 
-## Expected result
+**Expected result:**
 
 The user returns to the Flight Selection page without a system error.
 
-## Actual result
+**Actual result:**
 
-A **Notice** page displays `Error: System error` instead of the Flight Selection page. No flight selection content is displayed.
+A "Notice" page displays "Error: System error" instead of the Flight Selection page. No flight selection content is displayed.
 
-## Attachments
+**Attachments:**
 
-**Screenshot — error page**
+Screenshot — error page
 
 ![Screenshot — error page](../attachments/jal-error-page.png)
 

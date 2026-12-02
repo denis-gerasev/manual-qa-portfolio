@@ -5,30 +5,30 @@
 **Frequency:** Every time  
 **Severity:** Medium
 
-## Actions performed
+**Actions performed:**
 
 1. Open https://www.clarins.co.uk/.
-2. Click **Services** in the navigation bar.
-3. Scroll to the Finders section under **Browse our online Beauty Tools**.
-4. Click **Moisturiser finder**.
-5. Click **Find my perfect moisturiser in 30 seconds!**.
-6. Choose **Hydration**, **Energize**, **In the day**, and **Dry** in the quiz.
+2. Click "Services" in the navigation bar.
+3. Scroll to the Finders section under "Browse our online Beauty Tools".
+4. Click "Moisturiser finder".
+5. Click "Find my perfect moisturiser in 30 seconds!".
+6. Choose "Hydration", "Energize", "In the day", and "Dry" in the quiz.
 
-## Expected result
+**Expected result:**
 
-The recommended product is displayed with its price, purchase options, quantity selector and a working **Add to bag** button.
+The recommended product is displayed with its price, purchase options, quantity selector and a working "Add to bag" button.
 
-## Actual result
+**Actual result:**
 
-The recommended product, price and One time purchase / Subscription options load, but an empty grey box replaces the quantity selector and Add to bag button. The product cannot be added to the bag directly from the quiz.
+The recommended product, price and "One time purchase" / "Subscription" options load, but an empty grey box replaces the quantity selector and "Add to bag" button. The product cannot be added to the bag directly from the quiz.
 
-## Attachments
+**Attachments:**
 
-**Screenshot — actual result**
+Screenshot — actual result
 
 ![Screenshot — actual result](../attachments/clarins-grey-box.png)
 
-**Screenshot — working example**
+Screenshot — working example
 
 ![Screenshot — working example](../attachments/clarins-working-example.png)
 
