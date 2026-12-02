@@ -1,6 +1,7 @@
-**Title:** Pixel 8 - Flight selection - System error after using Android Back gesture  
-**Application:** JAL  
-**Environment:** Pixel 8, Android build CP3A.261005.005, JAL 6.6.4  
+# Pixel 8 - Flight selection - System error after using Android Back gesture
+
+**Product:** JAL 6.6.4  
+**Environment:** Pixel 8, Android build CP3A.261005.005  
 **Issue type:** Functional  
 **Frequency:** Every time  
 **Severity:** Medium  

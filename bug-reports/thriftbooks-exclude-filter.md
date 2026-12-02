@@ -1,5 +1,6 @@
-**Title:** Debian - Search - Exclude filter fails to exclude items with the selected condition  
-**Application:** ThriftBooks  
+# Debian - Search - Exclude filter fails to exclude items with the selected condition
+
+**Product:** ThriftBooks  
 **Environment:** Debian, Google Chrome 158.0.8127.88  
 **Issue type:** Functional  
 **Frequency:** Every time  

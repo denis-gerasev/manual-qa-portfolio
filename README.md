@@ -13,7 +13,7 @@ A collection of practical manual testing work for web and Android applications, 
 
 ## Bug reports
 
-| Application | Finding |
+| Product | Finding |
 | --- | --- |
 | Breezy Weather | [Chart stuttering](./bug-reports/breezy-weather-chart-stuttering.md) |
 | ThriftBooks | [Exclude filter](./bug-reports/thriftbooks-exclude-filter.md) |
@@ -29,4 +29,4 @@ Severity and priority reflect my assessment of impact and urgency, not official 
 - [Registration](./test-cases/registration.md) — positive, negative and boundary value cases based on assumed requirements.
 - [E-commerce checklist](./checklists/ecommerce-checklist.md) — historical checklist for True Skate Merch (website currently unavailable), covering navigation, responsive layout, search and cart.
 
-Some reports document historical observations and may no longer reflect current application behavior. The Breezy Weather finding is an independent observation of a previously reported issue, not a newly submitted defect. The login suite was executed on 2026-12-01 (5/5 passed). Registration test cases and the e-commerce checklist are unexecuted design artifacts.
+Some reports document historical observations and may no longer reflect current application behavior. The Breezy Weather finding is an independent observation of a previously reported issue, not a newly submitted defect. Registration test cases and the e-commerce checklist are unexecuted design artifacts.

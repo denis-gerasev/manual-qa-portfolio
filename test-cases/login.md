@@ -1,11 +1,11 @@
 # Login and logout test suite
 
-**Application:** [Practice Test Automation — Test Login](https://practicetestautomation.com/practice-test-login/)  
+**Product:** [Practice Test Automation — Test Login](https://practicetestautomation.com/practice-test-login/)  
 **Scope:** Login validation and logout  
 **Execution date:** 2026-12-01  
 **Environment:** Debian, Google Chrome 158.0.8127.88
 
-The public practice page documents the valid credentials and the expected results for successful login, invalid username and invalid password. The empty-field and logout cases use the expected behavior defined for this suite. These are public demo credentials, not personal account credentials.
+Successful login and invalid-credential cases follow the site's documented examples. Empty-field and logout expectations are defined for this suite. Credentials are public demo data.
 
 ## TC-LOGIN-001 — Verify login with valid credentials
 
@@ -13,24 +13,22 @@ The public practice page documents the valid credentials and the expected result
 
 **Preconditions:** User is logged out and the practice login page is open.
 
-**Test data:** Username `student`; password `Password123`.
+**Test data:** Username "student"; password "Password123".
 
-### Steps
+**Steps:**
 
-1. Enter the specified username in the Username field.
-2. Enter the specified password in the Password field.
-3. Click Submit.
+1. Enter the specified username in the "Username" field
+2. Enter the specified password in the "Password" field
+3. Click "Submit"
 
-### Expected result
+**Expected result:**
 
-- User is redirected to a URL containing `/logged-in-successfully/`.
+- User is redirected to a URL containing "/logged-in-successfully/".
 - A success message is displayed.
-- A Log out button is visible.
+- A "Log out" button is visible.
 
 **Actual result:** Matches expected result.  
 **Status:** Passed
-
----
 
 ## TC-LOGIN-002 — Verify login is rejected with an incorrect password
 
@@ -38,23 +36,21 @@ The public practice page documents the valid credentials and the expected result
 
 **Preconditions:** User is logged out and the practice login page is open.
 
-**Test data:** Username `student`; password `Password124`.
+**Test data:** Username "student"; password "Password124".
 
-### Steps
+**Steps:**
 
-1. Enter the specified username in the Username field.
-2. Enter the specified password in the Password field.
-3. Click Submit.
+1. Enter the specified username in the "Username" field
+2. Enter the specified password in the "Password" field
+3. Click "Submit"
 
-### Expected result
+**Expected result:**
 
 - Login is unsuccessful; the user remains on the login page.
-- Error message: `Your password is invalid!`
+- Error message: "Your password is invalid!"
 
 **Actual result:** Matches expected result.  
 **Status:** Passed
-
----
 
 ## TC-LOGIN-003 — Verify login is rejected with both fields empty
 
@@ -64,20 +60,18 @@ The public practice page documents the valid credentials and the expected result
 
 **Test data:** Both fields blank.
 
-### Steps
+**Steps:**
 
-1. Leave Username and Password empty.
-2. Click Submit.
+1. Leave "Username" and "Password" empty
+2. Click "Submit"
 
-### Expected result
+**Expected result:**
 
 - Login is unsuccessful; the user remains on the login page.
-- A validation or error message is displayed. Exact wording to be confirmed.
+- A validation or error message is displayed.
 
-**Actual result:** Login was rejected. The message `Your username is invalid!` was displayed.  
+**Actual result:** Login was rejected. The message "Your username is invalid!" was displayed.  
 **Status:** Passed
-
----
 
 ## TC-LOGIN-004 — Verify login is rejected with an incorrect username
 
@@ -85,23 +79,21 @@ The public practice page documents the valid credentials and the expected result
 
 **Preconditions:** User is logged out and the practice login page is open.
 
-**Test data:** Username `student1`; password `Password123`.
+**Test data:** Username "student1"; password "Password123".
 
-### Steps
+**Steps:**
 
-1. Enter the specified username in the Username field.
-2. Enter the specified password in the Password field.
-3. Click Submit.
+1. Enter the specified username in the "Username" field
+2. Enter the specified password in the "Password" field
+3. Click "Submit"
 
-### Expected result
+**Expected result:**
 
 - Login is unsuccessful; the user remains on the login page.
-- Error message: `Your username is invalid!`
+- Error message: "Your username is invalid!"
 
 **Actual result:** Matches expected result.  
 **Status:** Passed
-
----
 
 ## TC-LOGIN-005 — Verify logout succeeds
 
@@ -111,11 +103,11 @@ The public practice page documents the valid credentials and the expected result
 
 **Test data:** None.
 
-### Steps
+**Steps:**
 
-1. Click Log out.
+1. Click "Log out"
 
-### Expected result
+**Expected result:**
 
 - User is returned to the login page.
 - Login form is displayed.

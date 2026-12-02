@@ -1,6 +1,6 @@
 # E-commerce testing checklist
 
-**Application:** [True Skate Merch](https://trueskatemerch.com/)  
+**Product:** [True Skate Merch](https://trueskatemerch.com/)  
 **Execution:** Not run
 
 ## Scope
@@ -13,21 +13,21 @@ Checkout form, payment and order submission; external registration/login pages.
 
 ## Checks
 
-| ID | Area | Check | Status |
-| --- | --- | --- | --- |
-| CL-001 | Navigation | Product cards open the corresponding product pages | Not run |
-| CL-002 | Navigation | Site logo returns to the homepage | Not run |
-| CL-003 | Navigation | Browser Back returns to the preceding page without breaking navigation | Not run |
-| CL-004 | Responsiveness | Core content and controls remain usable at mobile width | Not run |
-| CL-005 | Responsiveness | Text does not overlap other content at mobile width | Not run |
-| CL-006 | Responsiveness | Core buttons remain visible and operable at mobile width | Not run |
-| CL-007 | Search | Suggestions are relevant to the entered query | Not run |
-| CL-008 | Search | Submitting a valid product query displays relevant results | Not run |
-| CL-009 | Search | Special characters in a query do not cause an unhandled error | Not run |
-| CL-010 | Search | A query with no matching products displays a clear empty state | Not run |
-| CL-011 | Cart | A selected product can be added to the cart | Not run |
-| CL-012 | Cart | A second free gift cannot be added when the one-free-gift rule applies | Not run |
-| CL-013 | Cart | Changing quantity updates the displayed quantity and totals | Not run |
-| CL-014 | Cart | Removing an item removes it from the cart | Not run |
-| CL-015 | Cart | The checkout button opens the checkout page | Not run |
-| CL-016 | Cart | Cart contents persist during normal browsing | Not run |
+| ID | Area | Check |
+| --- | --- | --- |
+| CL-001 | Navigation | Product cards open the corresponding product pages |
+| CL-002 | Navigation | Site logo returns to the homepage |
+| CL-003 | Navigation | Browser Back returns to the preceding page without breaking navigation |
+| CL-004 | Responsiveness | Core content and controls remain usable at mobile width |
+| CL-005 | Responsiveness | Text does not overlap other content at mobile width |
+| CL-006 | Responsiveness | Core buttons remain visible and operable at mobile width |
+| CL-007 | Search | Suggestions are relevant to the entered query |
+| CL-008 | Search | Submitting a valid product query displays relevant results |
+| CL-009 | Search | Special characters in a query do not cause an unhandled error |
+| CL-010 | Search | A query with no matching products displays a clear empty state |
+| CL-011 | Cart | A selected product can be added to the cart |
+| CL-012 | Cart | A second free gift cannot be added when the one-free-gift rule applies |
+| CL-013 | Cart | Changing quantity updates the displayed quantity and totals |
+| CL-014 | Cart | Removing an item removes it from the cart |
+| CL-015 | Cart | The checkout button opens the checkout page |
+| CL-016 | Cart | Cart contents persist during normal browsing |

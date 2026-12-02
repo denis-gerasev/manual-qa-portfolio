@@ -1,6 +1,6 @@
 # Login test execution report
 
-**Application:** [Practice Test Automation](https://practicetestautomation.com/practice-test-login/)  
+**Product:** [Practice Test Automation](https://practicetestautomation.com/practice-test-login/)  
 **Test suite:** [Login and logout](../test-cases/login.md)  
 **Execution date:** 2026-12-01  
 **Environment:** Debian, Google Chrome 158.0.8127.88
@@ -29,8 +29,8 @@ Manual functional testing of login and logout, including valid credentials, inco
 
 ## Defects and observations
 
-No failures against the defined expected results were reported. In TC-LOGIN-003, submitting both fields empty displayed `Your username is invalid!`. The test passed because login was rejected and an error was displayed. A required-field message might be clearer, but no requirement for specific wording was established.
+TC-LOGIN-003 displayed "Your username is invalid!" when both fields were empty. This meets the expected result, although a required-field message might be clearer. No specific wording was required.
 
 ## Conclusion
 
-All five planned cases passed (100% pass rate) in the tested environment. Results apply only to the defined suite; other environments, security, session management and broader authentication scenarios were not assessed.
+All planned cases passed in the tested environment. Other environments, security, session management and broader authentication scenarios were not assessed.
