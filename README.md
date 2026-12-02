@@ -27,6 +27,6 @@ Severity and priority reflect my assessment of impact and urgency, not official 
 
 - [Login and logout](./test-cases/login.md) — five executed positive and negative cases against a public practice application.
 - [Registration](./test-cases/registration.md) — positive, negative and boundary value cases based on assumed requirements.
-- [E-commerce checklist](./checklists/ecommerce-checklist.md) — navigation, responsive layout, search and cart.
+- [E-commerce checklist](./checklists/ecommerce-checklist.md) — historical checklist for True Skate Merch (website currently unavailable), covering navigation, responsive layout, search and cart.
 
 Some reports document historical observations and may no longer reflect current application behavior. The Breezy Weather finding is an independent observation of a previously reported issue, not a newly submitted defect. The login suite was executed on 2026-12-01 (5/5 passed). Registration test cases and the e-commerce checklist are unexecuted design artifacts.
