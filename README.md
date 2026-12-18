@@ -1,6 +1,6 @@
-# Manual QA Portfolio
+# Junior QA Engineer Portfolio
 
-Examples of manual testing for web and Android products.
+Sample test documentation for websites and Android apps.
 
 ## Contents
 
@@ -26,9 +26,9 @@ The True Skate Merch website used for the checklist is no longer available.
 
 ---
 
-# Портфолио Manual QA
+# Портфолио Junior QA Engineer
 
-Примеры ручного тестирования веб-сайтов и Android-приложений.
+Примеры тестовой документации для сайтов и Android-приложений.
 
 ## Содержание
 
