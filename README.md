@@ -6,7 +6,7 @@ Examples of manual testing for web and Android products.
 
 | Section | Description |
 | --- | --- |
-| [Bug reports](./bug-reports/) | 5 bug reports with supporting evidence |
+| [Bug reports](./bug-reports/) | 6 bug reports with supporting evidence |
 | [Test cases](./test-cases/) | Login, logout and registration |
 | [Checklists](./checklists/) | E-commerce testing |
 | [Test reports](./test-reports/) | Login test execution (5/5 passed) |
@@ -20,6 +20,7 @@ Examples of manual testing for web and Android products.
 | Clarins | [Missing purchase controls](./bug-reports/clarins-missing-purchase-controls.md) |
 | Marks & Spencer | [Colour filter mismatch](./bug-reports/marks-and-spencer-colour-filter.md) |
 | JAL | [Flight selection system error](./bug-reports/jal-flight-selection-error.md) |
+| SWISS | [Empty language dropdown](./bug-reports/swiss-empty-language-dropdown.md) |
 
 The True Skate Merch website used for the checklist is no longer available.
 
@@ -33,7 +34,7 @@ The True Skate Merch website used for the checklist is no longer available.
 
 | Раздел | Описание |
 | --- | --- |
-| [Баг-репорты](./bug-reports/) | 5 баг-репортов с приложенными материалами |
+| [Баг-репорты](./bug-reports/) | 6 баг-репортов с приложенными материалами |
 | [Тест-кейсы](./test-cases/) | Авторизация, выход из аккаунта и регистрация |
 | [Чек-листы](./checklists/) | Тестирование интернет-магазина |
 | [Отчёты о тестировании](./test-reports/) | Результаты тестирования авторизации (5/5) |
@@ -47,5 +48,6 @@ The True Skate Merch website used for the checklist is no longer available.
 | Clarins | [Отсутствие элементов управления покупкой](./bug-reports/clarins-missing-purchase-controls.md) |
 | Marks & Spencer | [Некорректная фильтрация по цвету](./bug-reports/marks-and-spencer-colour-filter.md) |
 | JAL | [Системная ошибка при выборе рейса](./bug-reports/jal-flight-selection-error.md) |
+| SWISS | [Пустой список языков в профиле](./bug-reports/swiss-empty-language-dropdown.md) |
 
 Сайт True Skate Merch, для которого был составлен чек-лист, больше недоступен.
